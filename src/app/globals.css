@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root{
+    --yellow: #feb321;
+}
+
+.h1 {
+  font-family: var(--font-poppins);
+}
